@@ -1,0 +1,12 @@
+type Line = { text: string; x: number; y: number; bold: boolean; size: number };
+type Link = { x: number; y: number; w: number; url: string };
+type Page = { lines?: Line[]; links?: Link[]; illustration?: boolean };
+export function at(text: string, x: number, y: number, style?: 'bold' | 'name'): Line;
+export function makePdf(pages: Page[]): Buffer;
+export function fresh(): Buffer;
+export function skillsOnly(pageCount?: number): Buffer;
+export function educationOnly(): Buffer;
+export function identityOnly(): Buffer;
+export function twoPage(): Buffer;
+export function longProfile(): Buffer;
+export function markup(): Buffer;

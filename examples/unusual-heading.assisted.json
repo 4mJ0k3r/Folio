@@ -1,0 +1,29 @@
+{
+  "name": "Mira Sen",
+  "headline": null,
+  "about": null,
+  "projects": [
+    {
+      "title": "Campus Atlas",
+      "description": "A keyboard-friendly map for finding rooms on campus.",
+      "technologies": [
+        "React",
+        "TypeScript"
+      ],
+      "links": []
+    }
+  ],
+  "experience": [],
+  "skills": [
+    "React",
+    "TypeScript"
+  ],
+  "education": [],
+  "certifications": [],
+  "achievements": [],
+  "contact": {
+    "email": null,
+    "phone": null,
+    "links": []
+  }
+}

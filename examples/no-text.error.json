@@ -1,0 +1,8 @@
+{
+  "error": {
+    "code": "NO_TEXT",
+    "message": "Choose a PDF with selectable text.",
+    "retryable": false,
+    "requestId": "req_demo_01"
+  }
+}

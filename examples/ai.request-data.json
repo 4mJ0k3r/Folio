@@ -1,0 +1,22 @@
+{
+  "blocks": [
+    {
+      "blockId": "B7",
+      "heading": "Things I shipped",
+      "lines": [
+        {
+          "id": "L31",
+          "text": "Campus Atlas"
+        },
+        {
+          "id": "L32",
+          "text": "A keyboard-friendly map for finding rooms on campus."
+        },
+        {
+          "id": "L33",
+          "text": "React, TypeScript"
+        }
+      ]
+    }
+  ]
+}

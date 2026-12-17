@@ -1,0 +1,81 @@
+{
+  "name": "Mira Sen",
+  "headline": "Frontend engineer",
+  "about": "I build accessible tools for students, from campus maps to shared reading lists.",
+  "projects": [
+    {
+      "title": "Campus Atlas",
+      "description": "A keyboard-friendly map for finding rooms on campus.",
+      "technologies": [
+        "React",
+        "TypeScript"
+      ],
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://atlas.example.org"
+        }
+      ]
+    },
+    {
+      "title": "Margin Notes",
+      "description": "A shared reading list with searchable notes and tags.",
+      "technologies": [
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://notes.example.org"
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Frontend intern",
+      "organization": "North Loop Studio",
+      "period": "May 2026 - Jul 2026",
+      "highlights": [
+        "Built accessible form components for the design system."
+      ]
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "Figma",
+    "Technical writing"
+  ],
+  "education": [
+    {
+      "qualification": "B.Tech in Computer Science",
+      "institution": "Riverbend Institute",
+      "period": "2023 - 2027",
+      "detail": null
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Web Accessibility",
+      "issuer": "Open Lab",
+      "period": "2026"
+    }
+  ],
+  "achievements": [
+    "Winner, Campus Build Day 2025"
+  ],
+  "contact": {
+    "email": "mira@example.org",
+    "phone": null,
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://mira.example.org"
+      }
+    ]
+  }
+}

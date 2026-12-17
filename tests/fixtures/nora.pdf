@@ -1,0 +1,48 @@
+%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 430 >>
+stream
+BT /FR 24 Tf 1 0 0 1 50 745 Tm (Nora Vale) Tj ET
+BT /FR 11 Tf 1 0 0 1 50 716 Tm (Design engineer) Tj ET
+BT /FB 14 Tf 1 0 0 1 50 678 Tm (Projects) Tj ET
+BT /FB 14 Tf 1 0 0 1 50 651 Tm (Night Signal) Tj ET
+BT /FR 11 Tf 1 0 0 1 50 630 Tm (An offline reading tool for commuters.) Tj ET
+BT /FR 11 Tf 1 0 0 1 50 611 Tm (Demo) Tj ET
+BT /FB 14 Tf 1 0 0 1 50 574 Tm (Skills) Tj ET
+BT /FR 11 Tf 1 0 0 1 50 548 Tm (Svelte, CSS, SQLite) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 609 80 623] /Border [0 0 0] /A << /S /URI /URI (https://night-signal.example.org) >> >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /FR 3 0 R /FB 4 0 R >> >> /Contents 5 0 R /Annots [6 0 R] >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000801 00000 n 
+0000000945 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1097
+%%EOF

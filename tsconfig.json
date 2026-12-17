@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target":"ES2023", "module":"NodeNext", "moduleResolution":"NodeNext",
+    "lib":["ES2023","DOM","DOM.Iterable"], "jsx":"react-jsx",
+    "strict":true,"noEmit":true,"skipLibCheck":true,"esModuleInterop":true,
+    "resolveJsonModule":true,"forceConsistentCasingInFileNames":true,"types":["node","vite/client"]
+  },
+  "include":["client/**/*.ts","client/**/*.tsx","shared/**/*.ts","server/**/*.ts","portfolio/**/*.ts","portfolio/**/*.tsx","tests/**/*.ts","vite.config.ts"]
+}

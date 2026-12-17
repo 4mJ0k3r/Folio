@@ -1,0 +1,19 @@
+{
+  "name": "Mira Sen",
+  "headline": null,
+  "about": null,
+  "projects": [],
+  "experience": [],
+  "skills": [
+    "React",
+    "TypeScript"
+  ],
+  "education": [],
+  "certifications": [],
+  "achievements": [],
+  "contact": {
+    "email": null,
+    "phone": null,
+    "links": []
+  }
+}

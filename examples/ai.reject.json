@@ -1,0 +1,12 @@
+{
+  "groups": [
+    {
+      "blockId": "B7",
+      "kind": "project",
+      "lineIds": [
+        "L31",
+        "L99"
+      ]
+    }
+  ]
+}
